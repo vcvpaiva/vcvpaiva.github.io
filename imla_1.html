@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intuitionistic Modal Logic</title>
+<meta name="description" content="A bibliography of intuitionistic and constructive modal logic, and a record of the IMLA workshops. Compiled by Valeria de Paiva.">
+<style>
+:root{
+  --bg:#fcfcfa; --fg:#1b1b19; --muted:#6a6a63; --rule:#e2e1db;
+  --link:#7a3b12; --accent:#9c5a22; --card:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#15151a; --fg:#e8e7e2; --muted:#9a998f;
+    --rule:#2d2d35; --link:#e0a269; --accent:#e8b680; --card:#1b1b21;}
+}
+:root[data-theme="dark"]{--bg:#15151a; --fg:#e8e7e2; --muted:#9a998f; --rule:#2d2d35;
+  --link:#e0a269; --accent:#e8b680; --card:#1b1b21;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.55 Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;}
+.wrap{max-width:46rem;margin:0 auto;padding:3.5rem 16px 5rem}
+header h1{font-size:1.9rem;margin:0 0 .35rem;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted)}
+nav{margin:2rem 0 2.5rem;padding:.9rem 0;border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;font-size:.86rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--link)}
+nav .n{color:var(--accent);font-variant-numeric:tabular-nums}
+section{margin:0 0 3rem}
+h2{font-size:1.02rem;text-transform:uppercase;letter-spacing:.08em;
+  margin:0 0 .3rem;font-weight:600}
+.sd{margin:0 0 1.2rem;color:var(--muted);font-size:.9rem}
+ol.pubs{list-style:none;margin:0;padding:0}
+ol.pubs li{display:flex;gap:1rem;padding:.75rem 0;border-top:1px solid var(--rule)}
+.y{flex:0 0 3rem;color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums;
+  padding-top:.15rem}
+.e{flex:1 1 auto;min-width:0}
+.t{font-weight:600;color:var(--fg);text-decoration:none}
+a.t{color:var(--link)}
+a.t:hover{text-decoration:underline}
+.m{color:var(--muted);font-size:.88rem;margin-top:.15rem}
+.ad{font-style:italic}
+.loc{font-variant-numeric:tabular-nums}
+.bx{margin-top:.35rem;font-size:.78rem}
+.bx summary{cursor:pointer;color:var(--muted);list-style:none;display:inline-block;
+  padding:.1rem .45rem;border:1px solid var(--rule);border-radius:3px}
+.bx summary::-webkit-details-marker{display:none}
+.bx summary:hover{color:var(--link);border-color:var(--link)}
+.bx[open] summary{margin-bottom:.4rem}
+.bx pre{margin:0;padding:.7rem .8rem;background:var(--card);border:1px solid var(--rule);
+  border-radius:4px;overflow-x:auto;white-space:pre;
+  font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--fg)}
+.cp{margin-top:.35rem;font:inherit;font-size:.78rem;cursor:pointer;color:var(--muted);
+  background:none;border:1px solid var(--rule);border-radius:3px;padding:.1rem .45rem}
+.cp:hover{color:var(--link);border-color:var(--link)}
+.l{margin-top:.3rem;font-size:.82rem}
+.l a{color:var(--accent);text-decoration:none;margin-right:.7rem}
+.l a:hover{text-decoration:underline}
+footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);
+  color:var(--muted);font-size:.85rem}
+footer a{color:var(--link)}
+@media(max-width:480px){
+  .wrap{padding-top:2.2rem}
+  ol.pubs li{flex-direction:column;gap:.15rem}
+  .y{flex:none}
+}
+</style>
+<style>
+h2{font-size:1.18rem;margin:2.6rem 0 .5rem;padding-top:1.1rem;border-top:1px solid var(--rule)}
+h3{font-size:1rem;margin:1.8rem 0 .4rem;color:var(--accent)}
+p{margin:.7rem 0}
+ul.ed{list-style:none;padding:0;margin:.6rem 0 0}
+ul.ed li{padding:.3rem 0 .3rem .9rem;border-left:2px solid var(--rule);margin:.25rem 0;
+  font-size:.93rem;color:var(--fg)}
+ul.bib{list-style:none;padding:0;margin:.8rem 0 0}
+ul.bib li{padding:.42rem 0 .42rem 1.6rem;text-indent:-1.6rem;border-bottom:1px solid var(--rule);
+  font-size:.93rem;line-height:1.5}
+ul.bib li:last-child{border-bottom:0}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.86rem}
+th,td{text-align:left;vertical-align:top;padding:.4rem .5rem;border-bottom:1px solid var(--rule)}
+th{color:var(--muted);font-weight:600;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+nav.toc{margin:.4rem 0 0;font-size:.9rem;color:var(--muted)}
+nav.toc a{color:var(--link);margin-right:1rem;white-space:nowrap}
+</style></head><body><div class="wrap">
+<header>
+<h1>Intuitionistic Modal Logic: A Bibliography</h1>
+<p>Valeria de Paiva &middot; 185 entries &middot; eight IMLA workshops, 1999&ndash;2026 &middot; last revised 5 December 2026</p>
+<nav class="toc"><a href="#about-this-list">About this list</a> <a href="#the-imla-workshops">The IMLA workshops</a> <a href="#bibliography-a-f">Bibliography A–F</a> <a href="#bibliography-g-o">Bibliography G–O</a> <a href="#bibliography-p-z">Bibliography P–Z</a></nav>
+</header>
+<h2 id="about-this-list">About this list</h2>
+<p>This is a working bibliography of intuitionistic and constructive modal logic, its semantics and proof theory, and its uses in type theory and computer science. It grew out of the Intuitionistic Modal Logic and Applications (IMLA) workshops, held eight times since 1999, and the first part records each edition: where it met, who organised it, who spoke, and where the papers ended up.</p>
+<p>The second part is a single alphabetical list. It keeps every entry of the February 2025 version, now with DOIs or stable links in place of the old Birmingham and CiteSeer addresses, merges duplicates, and adds the IMLA special-issue papers and the main constructive modal logic work since 2000. Entries marked [IMLA'yy] were presented at that workshop.</p>
+<h2 id="the-imla-workshops">The IMLA workshops</h2>
+<p>Eight IMLA workshops have met between 1999 and 2026, and five of them led to a journal special issue or a proceedings volume. The editions are listed in order, each with its programme and, where a talk was later published, a link to the published version.</p>
+<table>
+<tr><th>Edition</th><th>Date and place</th><th>Host meeting</th><th>Publication</th></tr>
+<tr><td>IMLA'99</td><td>6 July 1999, Trento</td><td>FLoC 1999</td><td><a href="https://doi.org/10.1017/S0960129501003310">MSCS 11(4), 2001</a></td></tr>
+<tr><td>IMLA'02</td><td>26 July 2002, Copenhagen</td><td>FLoC 2002</td><td>Bamberg technical report (2002); <a href="https://doi.org/10.1093/logcom/14.4.439">JLC 14(4), 2004</a></td></tr>
+<tr><td>IMLA'05</td><td>30 June 2005, Chicago</td><td>LICS 2005</td><td>abstracts on the workshop <a href="https://www.cs.cmu.edu/~fp/imla05/">site</a></td></tr>
+<tr><td>IMLA'08</td><td>23 June 2008, Pittsburgh</td><td>LICS 2008</td><td><a href="https://www.microsoft.com/en-us/research/publication/proceedings-of-the-workshop-on-intuitionistic-modal-logic-and-applications-imla08/">MSR-TR-2008-90</a>; <a href="https://doi.org/10.1016/j.ic.2011.10.004">Inf. Comput. 209(12), 2011</a></td></tr>
+<tr><td>IMLA'11</td><td>25 July 2011, Nancy</td><td>14th CLMPS</td><td><a href="https://doi.org/10.1093/logcom/exv042">JLC 28(5), 2018</a></td></tr>
+<tr><td>IMLA'13</td><td>7 April 2013, Rio de Janeiro</td><td>UNILOG 2013</td><td><a href="https://doi.org/10.1016/j.entcs.2013.12.008">ENTCS 300, 2014</a></td></tr>
+<tr><td>IMLA'17</td><td>17–21 July 2017, Toulouse</td><td>ESSLLI 2017</td><td><a href="https://collegepublications.co.uk/ifcolog/?00050">FLAP 8(8), 2021</a></td></tr>
+<tr><td>IMLA'26</td><td>24–25 July 2026, Lisbon</td><td>FLoC 2026</td><td>abstracts on the <a href="https://sonia-marin.github.io/imla26/">workshop site</a></td></tr>
+</table>
+<h3>IMLA'99, Trento</h3>
+<p>The first workshop was W5 of FLoC 1999, with Frank Pfenning as invited speaker (<a href="https://web.archive.org/web/20060827230117/http://floc99.itc.it/conferences/w5/program.htm">programme</a>). Revised versions of five talks appeared in the special issue <em>Modalities in Type Theory</em>, edited by M. Fairtlough, M. Mendler and E. Moggi, <em>Mathematical Structures in Computer Science</em> 11(4), 2001.</p>
+<ul class="ed">
+<li>F. Pfenning (invited), A judgmental reconstruction of modal logics → F. Pfenning and R. Davies, <a href="https://doi.org/10.1017/S0960129501003322">MSCS 11(4):511–540</a></li>
+<li>P. Aczel, The Russell–Prawitz modality → <a href="https://doi.org/10.1017/S0960129501003309">MSCS 11(4):541–554</a></li>
+<li>S. Artemov, Deep isomorphism of modal derivations and lambda-terms,   Technical Report CFIS 99-07, Cornell University, 1999. <em>Proceedings of the Workshop Intuitionistic Modal Logic and Applications</em>, Trento, Italy, 1999</li>
+<li>M. Ferrari, C. Fiorentini and P. Miglioli, Extracting information from intermediate T-systems → <a href="https://doi.org/10.1017/S0960129501003358">MSCS 11(4):589–596</a></li>
+<li>J. Goubault-Larrecq, Order-theoretic, geometric and combinatorial models of intuitionistic S4 proofs</li>
+<li>B. Hilken and D. Rydeheard, A first order modal logic and its sheaf models</li>
+<li>R. Holm, A constructive approach to state description semantics</li>
+<li>Z. Benaissa, E. Moggi, W. Taha and T. Sheard, Logical modalities and multi-stage programming</li>
+<li>J. Despeyroux and P. Leleu, Primitive recursion for higher order abstract syntax with dependent types → Recursion over objects of functional type, <a href="https://doi.org/10.1017/S0960129501003346">MSCS 11(4):555–572</a></li>
+<li>J. Howe, Proof search in Lax Logic → <a href="https://doi.org/10.1017/S0960129501003334">MSCS 11(4):573–588</a></li>
+</ul>
+<h3>IMLA'02, Copenhagen</h3>
+<p>The second workshop was part of FLoC 2002, with invited talks by Dana Scott and Giovanni Sambin (<a href="http://floc02.diku.dk/IMLA/program.html">programme</a>). Its proceedings appeared as a University of Bamberg technical report edited by R. Goré, M. Mendler and V. de Paiva, and the special issue <em>Intuitionistic Modal Logic and Applications</em>, edited by V. de Paiva, R. Goré and M. Mendler, appeared as <em>Journal of Logic and Computation</em> 14(4), 2004.</p>
+<ul class="ed">
+<li>D. Scott (invited), Realizability and modality</li>
+<li>G. Sambin (invited), Open truth and closed falsity</li>
+<li>S. Awodey and A. Bauer, Propositions as [types] → <a href="https://doi.org/10.1093/logcom/14.4.447">JLC 14(4):447–471</a></li>
+<li>C. Hermida, A categorical outlook on relational modalities and simulations → <a href="https://doi.org/10.1016/j.ic.2010.09.009">Inf. Comput. 209(12):1505–1517</a></li>
+<li>G. Bellin, an intuitionistic theory of assertive and conjectural judgements → G. Bellin and C. Biasi, Towards a logic for pragmatics, <a href="https://doi.org/10.1093/logcom/14.4.473">JLC 14(4):473–506</a></li>
+<li>O. Brunet, A modal logic for observation-based knowledge representation → A logic for partial system description, <a href="https://doi.org/10.1093/logcom/14.4.507">JLC 14(4):507–528</a></li>
+<li>J. M. Davoren, V. Coulthard, T. Moor, R. P. Goré and A. Nerode, Topological semantics for intuitionistic modal logics, and spatial discretisation by A/D maps</li>
+<li>M. E. Maietti and E. Ritter, Modal run-time analysis revisited</li>
+</ul>
+<p>The special issue also carries T. Crolard, A formulae-as-types interpretation of subtractive logic (<a href="https://doi.org/10.1093/logcom/14.4.529">JLC 14(4):529–570</a>) and L. Schröder and T. Mossakowski, Monad-independent dynamic logic in HasCasl (<a href="https://doi.org/10.1093/logcom/14.4.571">JLC 14(4):571–619</a>).</p>
+<h3>IMLA'05, Chicago</h3>
+<p>The third workshop was affiliated with LICS 2005 and organised by V. de Paiva and F. Pfenning (<a href="https://www.cs.cmu.edu/~fp/imla05/">programme</a>). ENTCS proceedings were planned but do not appear to have been published.</p>
+<ul class="ed">
+<li>D. Walker (invited), Checking properties of pointer programs</li>
+<li>Y. Venema (invited), Intuitionistic modal logic: observations from algebra and duality</li>
+<li>W. W. Tait (special contribution), Gödel's interpretation of intuitionism</li>
+<li>A. Nanevski, A modal calculus for named control effects</li>
+<li>C. Shan, A computational interpretation of classical S4 modal logic</li>
+<li>G. Bellin, A term calculus for dual intuitionistic logic</li>
+<li>P. Girard, Labeling sequents: motivations and applications</li>
+<li>C. Stewart, On the inferential role semantics of modal logic</li>
+<li>V. de Paiva, Constructive description logics: work in progress</li>
+</ul>
+<h3>IMLA'08, Pittsburgh</h3>
+<p>The fourth workshop was affiliated with LICS 2008, organised by V. de Paiva and A. Nanevski, with invited talks by Frank Pfenning and Torben Braüner (<a href="https://web.archive.org/web/20090413032207/http://www.cs.bham.ac.uk/~vdp/IMLA08.html">programme</a>). The proceedings are Microsoft Research report MSR-TR-2008-90, and an open-call special issue edited by V. de Paiva and B. Pientka appeared as <em>Information and Computation</em> 209(12), 2011.</p>
+<ul class="ed">
+<li>T. Braüner (invited), From classical to intuitionistic hybrid logic → Intuitionistic hybrid logic: introduction and survey, <a href="https://doi.org/10.1016/j.ic.2011.10.001">Inf. Comput. 209(12):1437–1446</a></li>
+<li>K. Kojima and A. Igarashi, On constructive linear-time temporal logic → <a href="https://doi.org/10.1016/j.ic.2010.09.008">Inf. Comput. 209(12):1491–1503</a></li>
+<li>R. Vestergaard, P. Lescanne and H. Ono, Constructive rationality implies backward induction for conscientious players</li>
+<li>S. Kramer, Reducing provability to knowledge in multi-agent systems</li>
+<li>N. R. Krishnaswami, A modal sequent calculus for propositional separation logic</li>
+<li>D. Galmiche and Y. Salhi, Calculi for an intuitionistic hybrid modal logic → Sequent calculi and decidability for intuitionistic hybrid logic, <a href="https://doi.org/10.1016/j.ic.2011.10.002">Inf. Comput. 209(12):1447–1463</a></li>
+<li>K. Ranalter, Two-sequent K and simple fibrations</li>
+<li>D. Garg, Principal-centric reasoning in constructive authorization logic</li>
+</ul>
+<p>The special issue also carries M. Mendler and S. Scheele, Cut-free Gentzen calculus for multimodal CK (<a href="https://doi.org/10.1016/j.ic.2011.10.003">1465–1490</a>), and S. Park and H. Im, A modal logic internalizing normal proofs (<a href="https://doi.org/10.1016/j.ic.2010.09.010">1519–1535</a>).</p>
+<h3>IMLA'11, Nancy</h3>
+<p>The fifth workshop was part of the 14th Congress of Logic, Methodology and Philosophy of Science, organised by V. de Paiva and N. Alechina (<a href="http://www.agents.cs.nott.ac.uk/events/imla11">programme</a>). The special issue, edited by C. Stewart, V. de Paiva and N. Alechina, appeared as <em>Journal of Logic and Computation</em> 28(5), 2018, opening with their retrospective <a href="https://doi.org/10.1093/logcom/exv042">Intuitionistic modal logic: a 15-year retrospective</a>.</p>
+<ul class="ed">
+<li>M. Mendler (invited), A simply typed calculus for semantic knowledge bases: Curry–Howard for constructive modal logics</li>
+<li>L. C. Pereira (invited), On the truth and meaning of constructive modalities</li>
+<li>B. Logan (invited), Keeping track of reasons for beliefs</li>
+<li>L. Straßburger (invited), Nested sequent systems for intuitionistic and modal logics</li>
+<li>R. J. Simmons and B. Toninho, Constructive provability logic → <a href="https://arxiv.org/abs/1205.6402">arXiv:1205.6402</a></li>
+<li>G. Bellin and K. Ranalter, Expectations: on pragmatic interpretations of classical logic in a bi-intuitionistic environment</li>
+<li>N. M. Peron and M. E. Coniglio, A generalization of Dugundji's theorem</li>
+<li>G. Primiero, A multi-modal type theory and its procedural semantics for safe distributed programming</li>
+</ul>
+<p>The special issue papers are F. Bavera and E. Bonelli, Justification logic and audited computation (<a href="https://doi.org/10.1093/logcom/exv037">909–934</a>); G. Bellin, M. Carrara and D. Chiffi, On an intuitionistic logic for pragmatics (<a href="https://doi.org/10.1093/logcom/exv036">935–966</a>); D. Galmiche and Y. Salhi, Tree-sequent calculi and decision procedures for intuitionistic modal logics (<a href="https://doi.org/10.1093/logcom/exv039">967–989</a>); and J. U. Hansen, T. Bolander and T. Braüner, Many-valued hybrid logic (<a href="https://doi.org/10.1093/logcom/exv040">883–908</a>).</p>
+<h3>IMLA'13, Rio de Janeiro</h3>
+<p>The sixth workshop met with UNILOG 2013, with invited speakers Yuri Gurevich, Luca Viganò and Gianluigi Bellin (<a href="https://sites.google.com/view/imla-rio2013/program">programme</a>). The proceedings, edited by V. de Paiva, M. Benevides, V. Nigam and E. Pimentel, are <em>Electronic Notes in Theoretical Computer Science</em> 300, 2014.</p>
+<ul class="ed">
+<li>R. Crouch and V. de Paiva, If, not when → <a href="https://doi.org/10.1016/j.entcs.2013.12.009">ENTCS 300:3–20</a></li>
+<li>A. Dodó and J. Marcos, A rich language for negative modalities → Negative modalities, consistency and determinedness, <a href="https://doi.org/10.1016/j.entcs.2013.12.010">ENTCS 300:21–45</a></li>
+<li>S. Kramer, Logic of negation-complete interactive proofs → <a href="https://doi.org/10.1016/j.entcs.2013.12.011">ENTCS 300:47–70</a></li>
+<li>K. Pouliasis and G. Primiero, J-Calc: a typed lambda calculus for intuitionistic justification logic → <a href="https://doi.org/10.1016/j.entcs.2013.12.012">ENTCS 300:71–87</a></li>
+<li>G. Steren and E. Bonelli, Intuitionistic hypothetical logic of proofs → <a href="https://doi.org/10.1016/j.entcs.2013.12.013">ENTCS 300:89–103</a></li>
+<li>A. V. Figallo and G. Pelaitay, An algebraic axiomatization of the IKt system</li>
+<li>R. de Freitas and P. Viana, A graph calculus for proving intuitionistic relation algebraic equations</li>
+<li>A. de Oliveira, Intuitionistic n-graphs: in search of the geometry of proofs</li>
+</ul>
+<h3>IMLA'17, Toulouse</h3>
+<p>The seventh workshop met in the first week of ESSLLI 2017, chaired by V. de Paiva and S. Artemov (<a href="https://sites.google.com/view/imla-2017/program">programme</a>). The special issue, with a preface by the two chairs, is <em>Journal of Applied Logics – IfCoLog Journal of Logics and their Applications</em> (FLAP) 8(8), 2021.</p>
+<ul class="ed">
+<li>S. Artemov (invited), Constructive knowledge: modal and beyond</li>
+<li>G. A. Kavvos, Intensionality, intensional recursion and the Gödel–Löb axiom → FLAP 8(8):2287–2312</li>
+<li>I. Shapirovsky, Analogs of Glivenko's translation for polymodal logics → Glivenko's theorem, finite height, and local tabularity, FLAP 8(8):2333–2348</li>
+<li>X. Parent, A modal characterisation of an intuitionistic I/O operation → FLAP 8(8):2349–2362</li>
+<li>P. Balbiani, J. Boudou, M. Diéguez and D. Fernández-Duque, Bisimulations for intuitionistic temporal logics → FLAP 8(8):2265–2286</li>
+<li>R. Kuznets, S. Marin and L. Straßburger, Justification logic for constructive modal logic → FLAP 8(8):2313–2332</li>
+<li>M. Bak, Introspective Kripke models and normalisation by evaluation for the λ□-calculus</li>
+<li>V. Peluce, On the paradox of belief</li>
+<li>A. Podgayts, Proof systems and models for the first-order primal logic</li>
+</ul>
+<h3>IMLA'26, Lisbon</h3>
+<p>The eighth workshop met at FLoC 2026, chaired by S. Marin and V. de Paiva (<a href="https://sonia-marin.github.io/imla26/">site</a>). There are no formal proceedings; two-page abstracts are on the site, and post-proceedings are under discussion.</p>
+<ul class="ed">
+<li>D. Ahman (invited), Temporal resource management via graded effects and graded modal types</li>
+<li>R. Clouston (invited), Semantics for intuitionistic modal logics: up from constructive K</li>
+<li>L. Cohen (invited), Controlling computational effects with modalities</li>
+<li>B. Pientka (invited), A type-theoretic framework for meta-programming</li>
+<li>B. Afshari and P. Padhiar, Cut-free proof theory for intuitionistic PDL</li>
+<li>J. Aguilera, D. Fernández-Duque and L. Pacheco, Polytopological semantics for intuitionistic modal logics</li>
+<li>V. Barroso-Nascimento, Higher-order Kripke models for intuitionistic and other non-classical modal logics</li>
+<li>J. Becker, A. Das, S. Marin and P. Padhiar, Second-order intuitionistic tense logic → see <a href="https://arxiv.org/abs/2602.06253">arXiv:2602.06253</a></li>
+<li>Y. Buzoku, Towards a labelled natural deduction for constructive modal logics</li>
+<li>T. Dalmonte, Weak constructive modal logics systematised</li>
+<li>A. De Domenico, Towards a logical characterization of effectful contextual modal type theory</li>
+<li>M. Girlando, R. Kuznets, S. Marin and L. Straßburger, An unfinished story: decidability of IS4</li>
+<li>Y. Ikeda, Gödel coding on fibrations and geminal categories</li>
+<li>A. Lorenzen, W. Tang and S. Lindley, A value trick for modal type systems</li>
+<li>Y. Montacute and L. Pacheco, Coderivative intuitionistic logics of topological and bimetric spaces</li>
+<li>S. Santiago-Fernández, D. Fernández-Duque and J. J. Joosten, The complexity of the constructive master modality</li>
+<li>L. Sauter, On the proof theory of constructive µ-calculus</li>
+<li>I. Shillito and N. Valliappan, Cover semantics for Fitch-style modal natural deduction</li>
+<li>M. Smykalla, T. Uustalu, N. Veltri and C.-S. Wan, Equality of proofs in substructural intuitionistic modal logics</li>
+<li>M. Sztajn, A. J. Solares Rojas and R. O. Rodriguez, KE-style tableaux for a family of intuitionistic modal logics</li>
+<li>S. Watters and E. Schoen, Proof-relevant Kripke semantics of µML via fixpoints of containers</li>
+<li>H. Yin, A. Murawski and L. Ong, Contextual modal MetaML: syntax and full abstraction</li>
+</ul>
+<h2 id="bibliography-a-f">Bibliography A–F</h2>
+<p>Entries run alphabetically by first author, with "de Paiva" under P and "de Groot" under G. Each title links to the published version where one exists; IMLA talks with no published version are listed without a link.</p>
+<ul class="bib">
+<li>M. Acclavio, D. Catta and F. Olimpieri. <a href="https://doi.org/10.1007/978-3-031-43513-3_19"><em>Canonicity of proofs in constructive modal logic</em></a>. TABLEAUX 2023, LNCS 14278, pp. 342–363, 2023.</li>
+<li>M. Acclavio, D. Catta and L. Straßburger. <a href="https://doi.org/10.1007/978-3-030-86059-2_25"><em>Game semantics for constructive modal logic</em></a>. TABLEAUX 2021, LNCS 12842, pp. 428–445, 2021.</li>
+<li>P. Aczel. <a href="https://doi.org/10.1017/S0960129501003309"><em>The Russell–Prawitz modality</em></a>. Mathematical Structures in Computer Science 11(4):541–554, 2001. [IMLA'99]</li>
+<li>A. Akbar Tabatabai and R. Jalali. <a href="https://doi.org/10.1016/j.apal.2024.103526"><em>Universal proof theory: feasible admissibility in intuitionistic modal logics</em></a>. Annals of Pure and Applied Logic 176(1):103526, 2025.</li>
+<li>N. Alechina, M. Mendler, V. de Paiva and E. Ritter. <a href="https://doi.org/10.1007/3-540-44802-0_21"><em>Categorical and Kripke semantics for constructive S4 modal logic</em></a>. Computer Science Logic (CSL 2001), LNCS 2142, pp. 292–307, 2001.</li>
+<li>N. Alechina and D. Shkatov. <em>On decidability of intuitionistic modal logics</em>. Methods for Modalities 3, LORIA, Nancy, 2003.</li>
+<li>N. Alechina and D. Shkatov. <a href="https://doi.org/10.1016/j.jal.2005.06.007"><em>A general method for proving decidability of intuitionistic modal logics</em></a>. Journal of Applied Logic 4(3):219–230, 2006.</li>
+<li>R. N. Almeida and N. Bezhanishvili. <a href="http://www.aiml.net/volumes/volume15/03-AlmeidaBezhanishvili.pdf"><em>Coalgebraic semantics for intuitionistic modal logic</em></a>. Advances in Modal Logic 15, pp. 59–77, 2024.</li>
+<li>R. Arisaka, A. Das and L. Straßburger. <a href="https://doi.org/10.2168/LMCS-11(3:7)2015"><em>On nested sequents for constructive modal logics</em></a>. Logical Methods in Computer Science 11(3), 2015.</li>
+<li>S. Artemov. <em>Deep isomorphism of modal derivations and lambda-terms</em>. [IMLA'99]</li>
+<li>S. Artemov and T. Protopopescu. <a href="https://doi.org/10.1017/S1755020315000374"><em>Intuitionistic epistemic logic</em></a>. Review of Symbolic Logic 9(2):266–298, 2016.</li>
+<li>S. Awodey and A. Bauer. <a href="https://doi.org/10.1093/logcom/14.4.447"><em>Propositions as [types]</em></a>. Journal of Logic and Computation 14(4):447–471, 2004. [IMLA'02]</li>
+<li>S. Awodey, L. Birkedal and D. S. Scott. <a href="https://doi.org/10.1017/S0960129502003675"><em>Local realizability toposes and a modal logic for computability</em></a>. Mathematical Structures in Computer Science 12(3):319–334, 2002. Earlier version in <a href="https://doi.org/10.1016/S1571-0661(04)00101-X">ENTCS 23(1), 1999</a>.</li>
+<li>P. Balbiani, J. Boudou, M. Diéguez and D. Fernández-Duque. <a href="https://collegepublications.co.uk/ifcolog/?00050"><em>Bisimulations for intuitionistic temporal logics</em></a>. Journal of Applied Logics – IfCoLog 8(8):2265–2286, 2021. [IMLA'17]</li>
+<li>P. Balbiani, H. Gao, Ç. Gencer and N. Olivetti. <a href="https://doi.org/10.4230/LIPIcs.CSL.2024.13"><em>A natural intuitionistic modal logic: axiomatization and bi-nested calculus</em></a>. CSL 2024, LIPIcs 288, 13:1–13:21, 2024.</li>
+<li>F. Bavera and E. Bonelli. <a href="https://doi.org/10.1093/logcom/exv037"><em>Justification logic and audited computation</em></a>. Journal of Logic and Computation 28(5):909–934, 2018. [IMLA'11 special issue]</li>
+<li>J. Becker, A. Das, S. Marin and P. Padhiar. <a href="https://arxiv.org/abs/2602.06253"><em>The proof theory and semantics of second-order (intuitionistic) tense logic</em></a>. arXiv:2602.06253, 2026. [IMLA'26]</li>
+<li>G. Bellin and C. Biasi. <a href="https://doi.org/10.1093/logcom/14.4.473"><em>Towards a logic for pragmatics. Assertions and conjectures</em></a>. Journal of Logic and Computation 14(4):473–506, 2004. [IMLA'02]</li>
+<li>G. Bellin, M. Carrara and D. Chiffi. <a href="https://doi.org/10.1093/logcom/exv036"><em>On an intuitionistic logic for pragmatics</em></a>. Journal of Logic and Computation 28(5):935–966, 2018. [IMLA'11 special issue]</li>
+<li>G. Bellin, V. de Paiva and E. Ritter. <em>Extended Curry–Howard correspondence for a basic constructive modal logic</em>. Methods for Modalities 2 (M4M-2), Amsterdam, November 2001.</li>
+<li>Z. Benaissa, E. Moggi, W. Taha and T. Sheard. <a href="https://citeseerx.ist.psu.edu/document?repid=rep1&amp;type=pdf&amp;doi=62cae8c6b87d7575ef8d66c5219a219a99f2a8f9"><em>Logical modalities and multi-stage programming</em></a>. [IMLA'99]</li>
+<li>M. Benevides and T. Maibaum. <a href="https://doi.org/10.1093/logcom/2.1.31"><em>A constructive presentation for the modal connective of necessity</em></a>. Journal of Logic and Computation 2(1):31–50, 1992.</li>
+<li>N. Benton, G. Bierman and V. de Paiva. <a href="https://doi.org/10.1017/S0956796898002998"><em>Computational types from a logical perspective</em></a>. Journal of Functional Programming 8(2):177–193, 1998.</li>
+<li>N. Benton, G. Bierman, V. de Paiva and M. Hyland. <a href="https://doi.org/10.1007/BFb0037099"><em>A term calculus for intuitionistic linear logic</em></a>. Typed Lambda Calculi and Applications (TLCA'93), LNCS 664, pp. 75–90, 1993.</li>
+<li>N. Benton, G. Bierman, V. de Paiva and M. Hyland. <em>Linear lambda-calculus and categorical models revisited</em>. Computer Science Logic (CSL'92), LNCS 702, 1993.</li>
+<li>N. Benton, G. Bierman, V. de Paiva and M. Hyland. <em>Term assignment for intuitionistic linear logic</em>. Technical Report 262, University of Cambridge Computer Laboratory, August 1992.</li>
+<li>G. Bezhanishvili. <a href="https://doi.org/10.1023/A:1010577628486"><em>Glivenko type theorems for intuitionistic modal logics</em></a>. Studia Logica 67(1):89–109, 2001.</li>
+<li>G. Bierman and V. de Paiva. <a href="https://doi.org/10.1023/A:1005291931660"><em>On an intuitionistic modal logic</em></a>. Studia Logica 65(3):383–416, 2000.</li>
+<li>L. Birkedal, R. Clouston, B. Mannaa, R. E. Møgelberg, A. M. Pitts and B. Spitters. <a href="https://doi.org/10.1017/S0960129519000197"><em>Modal dependent type theory and dependent right adjoints</em></a>. Mathematical Structures in Computer Science 30(2):118–138, 2020.</li>
+<li>A. Bizjak, H. B. Grathwohl, R. Clouston, R. E. Møgelberg and L. Birkedal. <a href="https://doi.org/10.1007/978-3-662-49630-5_2"><em>Guarded dependent type theory with coinductive types</em></a>. FoSSaCS 2016, LNCS 9634, pp. 20–35, 2016.</li>
+<li>M. Božić and K. Došen. <a href="https://www.jstor.org/stable/20015164"><em>Models for normal intuitionistic modal logics</em></a>. Studia Logica 43(3):217–245, 1984.</li>
+<li>T. Braüner. <a href="https://doi.org/10.1016/j.ic.2011.10.001"><em>Intuitionistic hybrid logic: introduction and survey</em></a>. Information and Computation 209(12):1437–1446, 2011. [IMLA'08]</li>
+<li>T. Braüner and V. de Paiva. <a href="https://doi.org/10.1016/j.jal.2005.06.009"><em>Intuitionistic hybrid logic</em></a>. Journal of Applied Logic 4(3):231–255, 2006. Earlier as <em>Towards constructive hybrid logic</em>, Methods for Modalities 3, Nancy, 2003, and a Roskilde University technical report, 2003.</li>
+<li>O. Brunet. <a href="https://doi.org/10.1093/logcom/14.4.507"><em>A logic for partial system description</em></a>. Journal of Logic and Computation 14(4):507–528, 2004. [IMLA'02]</li>
+<li>R. A. Bull. <em>A modal extension of intuitionist logic</em>. Notre Dame Journal of Formal Logic 6(2):142–146, 1965.</li>
+<li>R. A. Bull. <a href="https://doi.org/10.2307/2269696"><em>MIPC as the formalisation of an intuitionist concept of modality</em></a>. Journal of Symbolic Logic 31(4):609–616, 1966.</li>
+<li>C. Calcagno and E. Moggi. <a href="https://doi.org/10.1007/3-540-45350-4_9"><em>Multi-stage imperative languages: a conservative extension result</em></a>. SAIG 2000, LNCS 1924, pp. 92–107, 2000.</li>
+<li>C. Calcagno, E. Moggi and W. Taha. <a href="https://doi.org/10.1007/3-540-45022-X_4"><em>Closed types as a simple approach to safe imperative multi-stage programming</em></a>. ICALP 2000, LNCS 1853, pp. 25–36, 2000.</li>
+<li>R. Clouston. <a href="https://doi.org/10.1007/978-3-319-89366-2_14"><em>Fitch-style modal lambda calculi</em></a>. FoSSaCS 2018, LNCS 10803, pp. 258–275, 2018.</li>
+<li>W. Conradie, Y. Fomatati, A. Palmigiano and S. Sourabh. <a href="https://doi.org/10.1016/j.tcs.2014.10.027"><em>Algorithmic correspondence for intuitionistic modal mu-calculus</em></a>. Theoretical Computer Science 564:30–62, 2015.</li>
+<li>T. Crolard. <a href="https://doi.org/10.1093/logcom/14.4.529"><em>A formulae-as-types interpretation of subtractive logic</em></a>. Journal of Logic and Computation 14(4):529–570, 2004. [IMLA'02 special issue]</li>
+<li>R. Crouch and V. de Paiva. <a href="https://doi.org/10.1016/j.entcs.2013.12.009"><em>If, not when</em></a>. ENTCS 300:3–20, 2014. [IMLA'13]</li>
+<li>H. B. Curry. <a href="https://projecteuclid.org/ebooks/notre-dame-mathematical-lectures/A-Theory-of-Formal-Deducibility/toc/ndml/1175197175"><em>A Theory of Formal Deducibility</em></a>. Notre Dame Mathematical Lectures 6, second edition, 1957.</li>
+<li>T. Dalmonte. <a href="http://www.aiml.net/volumes/volume14/19-Dalmonte.pdf"><em>Wijesekera-style constructive modal logics</em></a>. Advances in Modal Logic 14, pp. 281–303, 2022.</li>
+<li>T. Dalmonte. <a href="https://doi.org/10.1017/S1755020325000097"><em>Minimal modal logics, constructive modal logics and their relations</em></a>. Review of Symbolic Logic 18(2):463–504, 2025.</li>
+<li>T. Dalmonte, C. Grellois and N. Olivetti. <a href="https://doi.org/10.1007/s10992-019-09539-3"><em>Intuitionistic non-normal modal logics: a general framework</em></a>. Journal of Philosophical Logic 49(5):833–882, 2020.</li>
+<li>T. Dalmonte, C. Grellois and N. Olivetti. <a href="https://doi.org/10.1007/978-3-030-86059-2_23"><em>Terminating calculi and countermodels for constructive modal logics</em></a>. TABLEAUX 2021, LNCS 12842, pp. 391–408, 2021.</li>
+<li>A. Das and S. Marin. <a href="https://doi.org/10.1007/978-3-031-43513-3_16"><em>On intuitionistic diamonds (and lack thereof)</em></a>. TABLEAUX 2023, LNCS 14278, pp. 283–301, 2023.</li>
+<li>A. Das, I. van der Giessen and S. Marin. <a href="https://doi.org/10.4230/LIPIcs.CSL.2024.22"><em>Intuitionistic Gödel–Löb logic, à la Simpson: labelled systems and birelational semantics</em></a>. CSL 2024, LIPIcs 288, 22:1–22:18, 2024.</li>
+<li>R. Davies. <a href="https://doi.org/10.1145/3011069"><em>A temporal-logic approach to binding-time analysis</em></a>. Journal of the ACM 64(1):1:1–1:45, 2017. Conference version in <a href="https://doi.org/10.1109/LICS.1996.561317">LICS 1996</a>, pp. 184–195.</li>
+<li>R. Davies and F. Pfenning. <a href="https://doi.org/10.1145/382780.382785"><em>A modal analysis of staged computation</em></a>. Journal of the ACM 48(3):555–604, 2001. Conference version in <a href="https://doi.org/10.1145/237721.237788">POPL 1996</a>, pp. 258–270.</li>
+<li>J. M. Davoren. <a href="https://doi.org/10.1051/ita:1999123"><em>Topologies, continuity and bisimulations</em></a>. Theoretical Informatics and Applications 33(4/5):357–381, 1999.</li>
+<li>J. M. Davoren. <a href="https://www.researchgate.net/publication/226579236_On_Hybrid_Systems_and_the_Modal_-calculus"><em>On hybrid systems and the modal mu-calculus</em></a>. Hybrid Systems V, LNCS 1567, pp. 38–69, 1999.</li>
+<li>J. M. Davoren, V. Coulthard, N. Markey and T. Moor. <a href="https://doi.org/10.1007/978-3-540-24743-2_19"><em>Non-deterministic temporal logics for general flow systems</em></a>. HSCC 2004, LNCS 2993, pp. 280–295, 2004.</li>
+<li>J. M. Davoren, V. Coulthard, T. Moor, R. P. Goré and A. Nerode. <a href="https://www.semanticscholar.org/paper/Topological-semantics-for-Intuitionistic-modal-and-Davoren-Coulthard/8c0f05f72238c7b20178488480dc37d5a546315d"><em>Topological semantics for intuitionistic modal logics, and spatial discretisation by A/D maps</em></a>. [IMLA'02]</li>
+<li>J. M. Davoren and R. P. Goré. <a href="https://doi.org/10.1142/9789812776471_0006"><em>Bimodal logics for reasoning about continuous dynamics</em></a>. Advances in Modal Logic 3 (Leipzig 2000), World Scientific, pp. 91–110, 2002.</li>
+<li>J. M. Davoren, T. Moor and A. Nerode. <a href="https://doi.org/10.1007/3-540-45873-5_14"><em>Hybrid control loops, A/D maps, and dynamic specifications</em></a>. HSCC 2002, LNCS 2289, pp. 149–163, 2002.</li>
+<li>J. M. Davoren and A. Nerode. <a href="https://doi.org/10.1109/5.871305"><em>Logics for hybrid systems</em></a>. Proceedings of the IEEE 88(7):985–1010, 2000.</li>
+<li>J. Despeyroux and P. Leleu. <a href="https://doi.org/10.1017/S0960129501003346"><em>Recursion over objects of functional type</em></a>. Mathematical Structures in Computer Science 11(4):555–572, 2001. Presented as <em>Primitive recursion for higher order abstract syntax with dependent types</em>. [IMLA'99]</li>
+<li>J. Despeyroux, F. Pfenning and C. Schürmann. <a href="https://doi.org/10.1007/3-540-62688-3_34"><em>Primitive recursion for higher-order abstract syntax</em></a>. TLCA'97, LNCS 1210, pp. 147–163, 1997. Journal version: C. Schürmann, J. Despeyroux and F. Pfenning, <a href="https://doi.org/10.1016/S0304-3975(00)00418-7">Theoretical Computer Science 266(1–2):1–57</a>, 2001.</li>
+<li>A. Dodó and J. Marcos. <a href="https://doi.org/10.1016/j.entcs.2013.12.010"><em>Negative modalities, consistency and determinedness</em></a>. ENTCS 300:21–45, 2014. [IMLA'13]</li>
+<li>K. Došen. <a href="https://doi.org/10.1007/BF00370809"><em>Models for stronger normal intuitionistic modal logics</em></a>. Studia Logica 44(1):39–70, 1985.</li>
+<li>W. B. Ewald. <a href="https://doi.org/10.2307/2273953"><em>Intuitionistic tense and modal logic</em></a>. Journal of Symbolic Logic 51(1):166–179, 1986.</li>
+<li>M. Fairtlough and M. Mendler. <a href="https://doi.org/10.1006/inco.1997.2627"><em>Propositional lax logic</em></a>. Information and Computation 137(1):1–33, 1997.</li>
+<li>M. Fairtlough and M. Mendler. <a href="https://doi.org/10.1007/3-540-45842-5_5"><em>On the logical content of computational type theory: a solution to Curry's problem</em></a>. Types for Proofs and Programs (TYPES 2000), LNCS 2277, pp. 63–78, 2002.</li>
+<li>M. Fairtlough and M. Mendler. <a href="https://doi.org/10.1023/A:1022937306253"><em>Intensional completeness in an extension of Gödel/Dummett logic</em></a>. Studia Logica 73(1):51–80, 2003.</li>
+<li>M. Fairtlough, M. Mendler and X. Cheng. <a href="https://doi.org/10.1007/3-540-44755-5_15"><em>Abstraction and refinement in higher-order logic</em></a>. TPHOLs 2001, LNCS 2152, pp. 201–216, 2001.</li>
+<li>M. Fairtlough, M. Mendler and E. Moggi. <a href="https://doi.org/10.1017/S0960129501003310"><em>Modalities in type theory</em></a>. Editorial, special issue of Mathematical Structures in Computer Science 11(4):507–509, 2001. [IMLA'99]</li>
+<li>M. Fairtlough, M. Mendler and M. Walton. <a href="https://www.uni-bamberg.de/fileadmin/uni/fakultaeten/wiai_professuren/grundlagen_informatik/papersMM/qll-clp.pdf"><em>First-order lax logic as a framework for constraint logic programming</em></a>. Technical report, University of Passau, 1997.</li>
+<li>D. Fernández-Duque. <a href="https://doi.org/10.23638/LMCS-14(3:3)2018"><em>The intuitionistic temporal logic of dynamical systems</em></a>. Logical Methods in Computer Science 14(3), 2018.</li>
+<li>M. Ferrari, C. Fiorentini and P. Miglioli. <a href="https://doi.org/10.1017/S0960129501003358"><em>Extracting information from intermediate semiconstructive HA-systems</em></a>. Mathematical Structures in Computer Science 11(4):589–596, 2001. Presented as <em>Extracting information from intermediate T-systems</em>. [IMLA'99]</li>
+<li>G. Fischer Servi. <em>On modal logic with an intuitionistic base</em>. Studia Logica 36:141–149, 1977.</li>
+<li>G. Fischer Servi. <em>Semantics for a class of intuitionistic modal calculi</em>. In M. L. Dalla Chiara (ed.), Italian Studies in the Philosophy of Science, Reidel, pp. 59–72, 1980.</li>
+<li>G. Fischer Servi. <em>Axiomatizations for some intuitionistic modal logics</em>. Rendiconti del Seminario Matematico dell'Università e Politecnico di Torino 42:179–194, 1984.</li>
+<li>F. B. Fitch. <em>Intuitionistic modal logic with quantifiers</em>. Portugaliae Mathematica 7(2):113–118, 1948.</li>
+<li>J. M. Font. <em>Modality and possibility in some intuitionistic modal logics</em>. Notre Dame Journal of Formal Logic 27(4):533–546, 1986.</li>
+</ul>
+<h2 id="bibliography-g-o">Bibliography G–O</h2>
+<ul class="bib">
+<li>D. Galmiche and Y. Salhi. <a href="https://doi.org/10.3166/jancl.20.373-421"><em>Label-free natural deduction systems for intuitionistic and classical modal logics</em></a>. Journal of Applied Non-Classical Logics 20(4):373–421, 2010.</li>
+<li>D. Galmiche and Y. Salhi. <a href="https://doi.org/10.1016/j.ic.2011.10.002"><em>Sequent calculi and decidability for intuitionistic hybrid logic</em></a>. Information and Computation 209(12):1447–1463, 2011. [IMLA'08]</li>
+<li>D. Galmiche and Y. Salhi. <a href="https://doi.org/10.1093/logcom/exv039"><em>Tree-sequent calculi and decision procedures for intuitionistic modal logics</em></a>. Journal of Logic and Computation 28(5):967–989, 2018. [IMLA'11 special issue]</li>
+<li>D. Garg and F. Pfenning. <a href="https://doi.org/10.1109/CSFW.2006.18"><em>Non-interference in constructive authorization logic</em></a>. Computer Security Foundations Workshop (CSFW 2006), pp. 283–296, 2006.</li>
+<li>N. Ghani, V. de Paiva and E. Ritter. <a href="https://doi.org/10.1007/BFb0055098"><em>Explicit substitutions for constructive necessity</em></a>. ICALP'98, LNCS 1443, pp. 743–754, 1998.</li>
+<li>M. Girlando, R. Kuznets, S. Marin, M. Morales and L. Straßburger. <a href="https://doi.org/10.1109/LICS56636.2023.10175684"><em>Intuitionistic S4 is decidable</em></a>. LICS 2023, pp. 1–13, 2023.</li>
+<li>R. Goldblatt. <em>Metamathematics of modal logic</em>. Reports on Mathematical Logic 6:31–42 and 7:21–52, 1976.</li>
+<li>R. Goldblatt. <a href="https://doi.org/10.1002/malq.19810273104"><em>Grothendieck topology as geometric modality</em></a>. Zeitschrift für Mathematische Logik und Grundlagen der Mathematik 27:495–529, 1981.</li>
+<li>R. Goldblatt. <em>Mathematics of Modality</em>. CSLI Lecture Notes 43, CSLI Publications, Stanford, 1993.</li>
+<li>R. Goldblatt. <a href="https://doi.org/10.1093/logcom/exq029"><em>Cover semantics for quantified lax logic</em></a>. Journal of Logic and Computation 21(6):1035–1063, 2011.</li>
+<li>R. Goré. <a href="https://doi.org/10.1007/10722086_21"><em>Dual intuitionistic logic revisited</em></a>. TABLEAUX 2000, LNAI 1847, pp. 252–267, 2000.</li>
+<li>R. Goré, M. Mendler and V. de Paiva (eds). <em>Intuitionistic Modal Logic and Applications (IMLA'02) Workshop Proceedings</em>. Technical report, University of Bamberg, July 2002. [IMLA'02]</li>
+<li>J. Goubault-Larrecq. <em>Order-theoretic, geometric and combinatorial models of intuitionistic S4 proofs</em>. [IMLA'99]</li>
+<li>D. Gratzer, J. Sterling and L. Birkedal. <a href="https://doi.org/10.1145/3341711"><em>Implementing a modal dependent type theory</em></a>. Proceedings of the ACM on Programming Languages 3(ICFP):107:1–107:29, 2019.</li>
+<li>C. Grefe. <em>Fischer Servi's intuitionistic modal logic has the finite model property</em>. Advances in Modal Logic 1, CSLI Publications, pp. 85–98, 1998.</li>
+<li>J. de Groot and D. Pattinson. <a href="https://doi.org/10.1007/978-3-662-59533-6_10"><em>Hennessy–Milner properties for (modal) bi-intuitionistic logic</em></a>. WoLLIC 2019, LNCS 11541, pp. 161–176, 2019.</li>
+<li>J. de Groot, I. Shillito and R. Clouston. <a href="https://doi.org/10.1109/LICS65433.2025.00020"><em>Semantical analysis of intuitionistic modal logics between CK and IK</em></a>. LICS 2025, pp. 169–182, 2025.</li>
+<li>J. U. Hansen, T. Bolander and T. Braüner. <a href="https://doi.org/10.1093/logcom/exv040"><em>Many-valued hybrid logic</em></a>. Journal of Logic and Computation 28(5):883–908, 2018. [IMLA'11 special issue]</li>
+<li>C. Hermida. <a href="https://doi.org/10.1016/j.ic.2010.09.009"><em>A categorical outlook on relational modalities and simulations</em></a>. Information and Computation 209(12):1505–1517, 2011. [IMLA'02]</li>
+<li>B. P. Hilken. <em>Duality for intuitionistic modal algebras</em>. Technical Report UMCS-96-12-2, Department of Computer Science, University of Manchester, 1996.</li>
+<li>B. P. Hilken. <em>Topological duality for intuitionistic modal algebras</em>. Informal Workshop on Monads and Intuitionistic Modal Logic, University of Sheffield, September 1998. Journal version in Journal of Pure and Applied Algebra 148:171–189, 2000.</li>
+<li>B. Hilken and D. Rydeheard. <em>A first order modal logic and its sheaf models</em>. [IMLA'99]</li>
+<li>R. Holm. <em>A constructive approach to state description semantics</em>. [IMLA'99]</li>
+<li>J. M. Howe. <a href="https://doi.org/10.1017/S0960129501003334"><em>Proof search in lax logic</em></a>. Mathematical Structures in Computer Science 11(4):573–588, 2001. [IMLA'99]</li>
+<li>R. Iemhoff. <a href="https://doi.org/10.1093/logcom/exy026"><em>Terminating sequent calculi for two intuitionistic modal logics</em></a>. Journal of Logic and Computation 28(7):1701–1712, 2018.</li>
+<li>Y. Kakutani. <a href="https://doi.org/10.1007/978-3-540-76637-7_27"><em>Call-by-name and call-by-value in normal modal logic</em></a>. APLAS 2007, LNCS 4807, pp. 399–414, 2007.</li>
+<li>G. A. Kavvos. <a href="https://arxiv.org/abs/1605.08106"><em>The many worlds of modal λ-calculi: I. Curry–Howard for necessity, possibility and time</em></a>. arXiv:1605.08106, 2016.</li>
+<li>G. A. Kavvos. <a href="https://doi.org/10.23638/LMCS-16(3:10)2020"><em>Dual-context calculi for modal logic</em></a>. Logical Methods in Computer Science 16(3), 2020. Conference version in <a href="https://doi.org/10.1109/LICS.2017.8005089">LICS 2017</a>.</li>
+<li>G. A. Kavvos. <a href="https://collegepublications.co.uk/ifcolog/?00050"><em>Intensionality, intensional recursion and the Gödel–Löb axiom</em></a>. Journal of Applied Logics – IfCoLog 8(8):2287–2312, 2021. [IMLA'17]</li>
+<li>G. A. Kavvos. <a href="https://doi.org/10.4230/LIPIcs.FSCD.2024.14"><em>Two-dimensional Kripke semantics I: presheaves</em></a>. FSCD 2024, LIPIcs 299, 14:1–14:23, 2024.</li>
+<li>S. Kobayashi. <a href="https://doi.org/10.1016/S0304-3975(96)00169-7"><em>Monad as modality</em></a>. Theoretical Computer Science 175(1):29–74, 1997.</li>
+<li>K. Kojima and A. Igarashi. <a href="https://doi.org/10.1016/j.ic.2010.09.008"><em>Constructive linear-time temporal logic: proof systems and Kripke semantics</em></a>. Information and Computation 209(12):1491–1503, 2011. [IMLA'08]</li>
+<li>S. Kramer. <a href="https://doi.org/10.1016/j.entcs.2013.12.011"><em>Logic of negation-complete interactive proofs (formal theory of epistemic deciders)</em></a>. ENTCS 300:47–70, 2014. [IMLA'13]</li>
+<li>R. Kuznets, S. Marin and L. Straßburger. <a href="https://collegepublications.co.uk/ifcolog/?00050"><em>Justification logic for constructive modal logic</em></a>. Journal of Applied Logics – IfCoLog 8(8):2313–2332, 2021. [IMLA'17]</li>
+<li>D. R. Licata, M. Shulman and M. Riley. <a href="https://doi.org/10.4230/LIPIcs.FSCD.2017.25"><em>A fibrational framework for substructural and modal logics</em></a>. FSCD 2017, LIPIcs 84, 25:1–25:22, 2017.</li>
+<li>T. Litak. <a href="https://arxiv.org/abs/1708.05607"><em>Constructive modalities with provability smack</em></a>. In G. Bezhanishvili (ed.), <a href="https://doi.org/10.1007/978-94-017-8860-1_8">Leo Esakia on Duality in Modal and Intuitionistic Logics</a>, Outstanding Contributions to Logic 4, Springer, 2014.</li>
+<li>T. Litak, M. Polzer and U. Rabenstein. <a href="https://doi.org/10.4230/LIPIcs.FSCD.2017.27"><em>Negative translations and normal modality</em></a>. FSCD 2017, LIPIcs 84, 27:1–27:18, 2017.</li>
+<li>D. S. Macnab. <em>Modal operators on Heyting algebras</em>. Algebra Universalis 12:5–29, 1981.</li>
+<li>S. Marin and L. Straßburger. <a href="http://www.aiml.net/volumes/volume10/Marin-Strassburger.pdf"><em>Label-free modular systems for classical and intuitionistic modal logics</em></a>. Advances in Modal Logic 10, pp. 387–406, 2014.</li>
+<li>M. Mendler. <em>A Modal Logic for Handling Behavioural Constraints in Formal Hardware Verification</em>. PhD thesis, University of Edinburgh, ECS-LFCS-93-255, 1993.</li>
+<li>M. Mendler. <a href="https://doi.org/10.1093/jigpal/8.6.821"><em>Characterising combinational timing analyses in intuitionistic modal logic</em></a>. Logic Journal of the IGPL 8(6):821–852, 2000.</li>
+<li>M. Mendler. <a href="https://doi.org/10.1023/A:1008780817617"><em>Timing analysis of combinational circuits in intuitionistic propositional logic</em></a>. Formal Methods in System Design 17(1):5–37, 2000.</li>
+<li>M. Mendler and V. de Paiva. <a href="https://ceur-ws.org/Vol-136"><em>Constructive CK for contexts</em></a>. Context Representation and Reasoning (CRR'05), CEUR Workshop Proceedings 136, 2005.</li>
+<li>M. Mendler and M. Fairtlough. <em>Ternary simulation: refinement of binary functions or abstraction of real-time behaviour?</em> Designing Correct Circuits (DCC'96), 1996.</li>
+<li>M. Mendler and S. Scheele. <a href="https://doi.org/10.1016/j.ic.2011.10.003"><em>Cut-free Gentzen calculus for multimodal CK</em></a>. Information and Computation 209(12):1465–1490, 2011. [IMLA'08 special issue]</li>
+<li>M. Mendler and S. Scheele. <a href="https://doi.org/10.3233/FI-2014-984"><em>On the computational interpretation of CKn for contextual information processing</em></a>. Fundamenta Informaticae 130(1):125–162, 2014.</li>
+<li>M. Mendler, S. Scheele and L. Burke. <a href="https://doi.org/10.1007/978-3-030-86059-2_26"><em>The Došen square under construction: a tale of four modalities</em></a>. TABLEAUX 2021, LNCS 12842, pp. 446–465, 2021.</li>
+<li>E. Moggi. <em>Computational lambda-calculus and monads</em>. Technical Report ECS-LFCS-88-66, University of Edinburgh, 1988.</li>
+<li>E. Moggi. <a href="https://doi.org/10.1109/LICS.1989.39155"><em>Computational lambda-calculus and monads</em></a>. LICS 1989, pp. 14–23, 1989.</li>
+<li>E. Moggi. <a href="https://doi.org/10.1016/0890-5401(91)90052-4"><em>Notions of computation and monads</em></a>. Information and Computation 93(1):55–92, 1991.</li>
+<li>E. Moggi. <a href="https://doi.org/10.1109/LICS.1994.316054"><em>A general semantics for evaluation logic</em></a>. LICS 1994, pp. 353–362, 1994.</li>
+<li>E. Moggi. <em>A categorical analysis of multi-level languages</em>.</li>
+<li>E. Moggi, W. Taha, Z. Benaissa and T. Sheard. <a href="https://doi.org/10.1007/3-540-49099-X_13"><em>An idealized MetaML: simpler, and more expressive</em></a>. ESOP 1999, LNCS 1576, pp. 193–207, 1999.</li>
+<li>T. Moor and J. M. Davoren. <a href="https://doi.org/10.1007/3-540-45351-2_35"><em>Robust controller synthesis for hybrid systems using modal logic</em></a>. HSCC 2001, LNCS 2034, pp. 433–446, 2001.</li>
+<li>T. Moor, J. M. Davoren and B. D. O. Anderson. <em>Robust hybrid control from a behavioural perspective</em>. 41st IEEE Conference on Decision and Control, Las Vegas, pp. 1169–1174, 2002.</li>
+<li>T. Moor, J. M. Davoren and J. Raisch. <em>Modular supervisory control of a class of hybrid systems in a behavioural framework</em>. European Control Conference (ECC 2001), Porto, pp. 870–875, 2001.</li>
+<li>T. Moor, J. M. Davoren and J. Raisch. <em>Strategic refinements in abstraction based supervisory control of hybrid systems</em>. 6th International Workshop on Discrete Event Systems, Zaragoza, pp. 329–334, 2002.</li>
+<li>T. Moor, J. Raisch and J. M. Davoren. <em>Computational advantages of a two-level hybrid control architecture</em>. 40th IEEE Conference on Decision and Control, Orlando, pp. 358–363, 2001.</li>
+<li>T. Moor, J. Raisch and J. M. Davoren. <em>Admissibility criteria for hierarchical design of hybrid control systems</em>. IFAC Conference on Analysis and Design of Hybrid Systems (ADHS'03), Saint-Malo, 2003.</li>
+<li>T. Murphy VII, K. Crary, R. Harper and F. Pfenning. <a href="https://doi.org/10.1109/LICS.2004.1319623"><em>A symmetric modal lambda calculus for distributed computing</em></a>. LICS 2004, pp. 286–295, 2004.</li>
+<li>H. Nakano. <a href="https://doi.org/10.1109/LICS.2000.855774"><em>A modality for recursion</em></a>. LICS 2000, pp. 255–266, 2000.</li>
+<li>A. Nanevski, F. Pfenning and B. Pientka. <a href="https://doi.org/10.1145/1352582.1352591"><em>Contextual modal type theory</em></a>. ACM Transactions on Computational Logic 9(3):23:1–23:49, 2008.</li>
+<li>H. Ono. <em>On some intuitionistic modal logics</em>. Publications of the Research Institute for Mathematical Sciences, Kyoto University 13:687–722, 1977.</li>
+</ul>
+<h2 id="bibliography-p-z">Bibliography P–Z</h2>
+<ul class="bib">
+<li>L. Pacheco. <a href="https://arxiv.org/abs/2408.16428"><em>Collapsing constructive and intuitionistic modal logics</em></a>. arXiv:2408.16428, 2024.</li>
+<li>L. Pacheco. <a href="https://arxiv.org/abs/2604.23273"><em>The constructive μ-calculus: game semantics and non-wellfounded proof systems</em></a>. arXiv:2604.23273, 2026.</li>
+<li>V. de Paiva. <a href="https://doi.org/10.1007/3-540-44958-2_10"><em>Natural deduction and context as (constructive) modality</em></a>. CONTEXT 2003, Stanford, LNAI 2680, pp. 116–129, 2003.</li>
+<li>V. de Paiva and S. Artemov. <em>Preface to Intuitionistic Modal Logic 2017</em>. Journal of Applied Logics – IfCoLog 8(8):2261–2264, 2021. [IMLA'17]</li>
+<li>V. de Paiva, M. Benevides, V. Nigam and E. Pimentel (eds). <a href="https://doi.org/10.1016/j.entcs.2013.12.008"><em>Proceedings of the 6th Workshop on Intuitionistic Modal Logic and Applications (IMLA 2013)</em></a>. ENTCS 300, 2014. [IMLA'13]</li>
+<li>V. de Paiva, R. Goré and M. Mendler. <a href="https://doi.org/10.1093/logcom/14.4.439"><em>Editorial: Intuitionistic Modal Logic and Applications</em></a>. Journal of Logic and Computation 14(4):439–446, 2004. [IMLA'02]</li>
+<li>V. de Paiva, E. H. Haeusler and A. Rademaker. <a href="https://doi.org/10.1016/j.entcs.2011.06.010"><em>Constructive description logics hybrid-style</em></a>. HyLo 2010, ENTCS 273:21–31, 2011.</li>
+<li>V. de Paiva and A. Nanevski (eds). <a href="https://www.microsoft.com/en-us/research/publication/proceedings-of-the-workshop-on-intuitionistic-modal-logic-and-applications-imla08/"><em>Proceedings of the Workshop on Intuitionistic Modal Logic and Applications (IMLA'08)</em></a>. Microsoft Research Technical Report MSR-TR-2008-90, 2008. [IMLA'08]</li>
+<li>V. de Paiva and B. Pientka. <a href="https://doi.org/10.1016/j.ic.2011.10.004"><em>Intuitionistic Modal Logic and Applications (IMLA 2008)</em></a>. Preface, Information and Computation 209(12):1435–1436, 2011. [IMLA'08]</li>
+<li>V. de Paiva and E. Ritter. <em>Basic constructive modality</em>. In J.-Y. Béziau and M. E. Coniglio (eds), Logic without Frontiers: Festschrift for Walter Alexandre Carnielli on the Occasion of his 60th Birthday, College Publications, pp. 411–428, 2011.</li>
+<li>X. Parent. <a href="https://collegepublications.co.uk/ifcolog/?00050"><em>A modal characterisation of an intuitionistic I/O operation</em></a>. Journal of Applied Logics – IfCoLog 8(8):2349–2362, 2021. [IMLA'17]</li>
+<li>S. Park and H. Im. <a href="https://doi.org/10.1016/j.ic.2010.09.010"><em>A modal logic internalizing normal proofs</em></a>. Information and Computation 209(12):1519–1535, 2011. [IMLA'08 special issue]</li>
+<li>F. Pfenning. <a href="https://doi.org/10.1109/LICS.2001.932499"><em>Intensionality, extensionality, and proof irrelevance in modal type theory</em></a>. LICS 2001, pp. 221–230, 2001.</li>
+<li>F. Pfenning and R. Davies. <a href="https://doi.org/10.1017/S0960129501003322"><em>A judgmental reconstruction of modal logic</em></a>. Mathematical Structures in Computer Science 11(4):511–540, 2001. From the invited talk at IMLA'99. [IMLA'99]</li>
+<li>F. Pfenning and H.-C. Wong. <a href="https://doi.org/10.1016/S1571-0661(04)00028-3"><em>On a modal λ-calculus for S4</em></a>. MFPS 1995, ENTCS 1:515–534, 1995.</li>
+<li>B. Pientka, A. Abel, F. Ferreira, D. Thibodeau and R. Zucchini. <a href="https://arxiv.org/abs/1901.03378"><em>Cocon: computation in contextual type theory</em></a>. arXiv:1901.03378, 2019.</li>
+<li>G. Plotkin and C. Stirling. <em>A framework for intuitionistic modal logics</em>. Theoretical Aspects of Reasoning about Knowledge (TARK 1986), Monterey, pp. 399–406, 1986.</li>
+<li>K. Pouliasis and G. Primiero. <a href="https://doi.org/10.1016/j.entcs.2013.12.012"><em>J-Calc: a typed lambda calculus for intuitionistic justification logic</em></a>. ENTCS 300:71–87, 2014. [IMLA'13]</li>
+<li>D. Prawitz. <em>Natural Deduction: A Proof-Theoretical Study</em>. Almqvist and Wiksell, Stockholm, 1965.</li>
+<li>A. N. Prior. <em>Time and Modality</em>. Clarendon Press, Oxford, 1957.</li>
+<li>Y. Sato. <a href="https://arxiv.org/abs/2608.29708"><em>Intuitionistic and constructive modal logics for classical modal logicians</em></a>. arXiv:2608.29708, 2026.</li>
+<li>L. Schröder and T. Mossakowski. <a href="https://doi.org/10.1093/logcom/14.4.571"><em>Monad-independent dynamic logic in HasCasl</em></a>. Journal of Logic and Computation 14(4):571–619, 2004. [IMLA'02 special issue]</li>
+<li>I. Shapirovsky. <a href="https://collegepublications.co.uk/ifcolog/?00050"><em>Glivenko's theorem, finite height, and local tabularity</em></a>. Journal of Applied Logics – IfCoLog 8(8):2333–2348, 2021. [IMLA'17]</li>
+<li>T. Sheard. <a href="https://doi.org/10.1007/10704973_5"><em>Using MetaML: a staged programming language</em></a>. Advanced Functional Programming 1998, LNCS 1608, pp. 207–239, 1999.</li>
+<li>M. Shulman. <a href="https://doi.org/10.1017/S0960129517000147"><em>Brouwer's fixed-point theorem in real-cohesive homotopy type theory</em></a>. Mathematical Structures in Computer Science 28(6):856–941, 2018.</li>
+<li>R. J. Simmons and B. Toninho. <a href="https://arxiv.org/abs/1205.6402"><em>Constructive provability logic</em></a>. arXiv:1205.6402, 2012. [IMLA'11]</li>
+<li>A. K. Simpson. <a href="https://hdl.handle.net/1842/407"><em>The Proof Theory and Semantics of Intuitionistic Modal Logic</em></a>. PhD thesis, University of Edinburgh, 1994.</li>
+<li>V. H. Sotirov. <em>Modal theories with intuitionistic logic</em>. In Mathematical Logic: Proceedings of the Conference in Memory of A. A. Markov, Sofia 1980, Bulgarian Academy of Sciences, 1984.</li>
+<li>G. Steren and E. Bonelli. <a href="https://doi.org/10.1016/j.entcs.2013.12.013"><em>Intuitionistic hypothetical logic of proofs</em></a>. ENTCS 300:89–103, 2014. [IMLA'13] Extended as E. Bonelli and G. Steren, <a href="https://doi.org/10.1007/s11787-014-0098-0"><em>Hypothetical logic of proofs</em></a>, Logica Universalis 8(1):103–140, 2014.</li>
+<li>C. A. Stewart, V. de Paiva and N. Alechina. <a href="https://doi.org/10.1093/logcom/exv042"><em>Intuitionistic modal logic: a 15-year retrospective</em></a>. Journal of Logic and Computation 28(5):873–882, 2018. [IMLA'11]</li>
+<li>L. Straßburger. <a href="https://doi.org/10.1007/978-3-642-37075-5_14"><em>Cut elimination in nested sequents for intuitionistic modal logics</em></a>. FoSSaCS 2013, LNCS 7794, pp. 209–224, 2013.</li>
+<li>W. Taha. <a href="https://doi.org/10.1145/328690.328697"><em>A sound reduction semantics for untyped CBN multi-stage computation. Or, the theory of MetaML is non-trivial</em></a>. PEPM 2000, pp. 34–43, 2000.</li>
+<li>W. Taha, Z. Benaissa and T. Sheard. <a href="https://doi.org/10.1007/BFb0055113"><em>Multi-stage programming: axiomatization and type safety</em></a>. ICALP'98, LNCS 1443, pp. 918–929, 1998.</li>
+<li>W. Taha and T. Sheard. <em>Multi-stage programming</em>. ICFP 1997, p. 321, 1997.</li>
+<li>W. Taha and T. Sheard. <a href="https://doi.org/10.1145/258993.259019"><em>Multi-stage programming with explicit annotations</em></a>. PEPM 1997, pp. 203–217, 1997.</li>
+<li>W. Taha and T. Sheard. <a href="https://doi.org/10.1016/S0304-3975(00)00053-0"><em>MetaML and multi-stage programming with explicit annotations</em></a>. Theoretical Computer Science 248(1–2):211–242, 2000.</li>
+<li>N. Valliappan, F. Ruch and C. Tomé Cortiñas. <a href="https://doi.org/10.1145/3547649"><em>Normalization for Fitch-style modal calculi</em></a>. Proceedings of the ACM on Programming Languages 6(ICFP):772–798, 2022.</li>
+<li>I. van der Giessen. <a href="https://dspace.library.uu.nl/handle/1874/423244"><em>Uniform Interpolation and Admissible Rules: Proof-theoretic Investigations into (Intuitionistic) Modal Logics</em></a>. PhD thesis, Utrecht University, 2022.</li>
+<li>R. Vestergaard, P. Lescanne and H. Ono. <em>Constructive rationality implies backward induction for conscientious players</em>. In MSR-TR-2008-90. [IMLA'08]</li>
+<li>P. Wickline, P. Lee and F. Pfenning. <a href="https://doi.org/10.1145/277650.277727"><em>Run-time code generation and Modal-ML</em></a>. PLDI 1998, pp. 224–235, 1998.</li>
+<li>P. Wickline, P. Lee, F. Pfenning and R. Davies. <a href="https://doi.org/10.1145/289121.289129"><em>Modal types as staging specifications for run-time code generation</em></a>. ACM Computing Surveys 30(3es), 1998.</li>
+<li>D. Wijesekera. <a href="https://doi.org/10.1016/0168-0072(90)90059-B"><em>Constructive modal logics I</em></a>. Annals of Pure and Applied Logic 50(3):271–301, 1990.</li>
+<li>D. Wijesekera. <em>Concurrent dynamic logic</em>. International Symposium on Mathematics in Artificial Intelligence I, 1990.</li>
+<li>D. Wijesekera. <em>Constructive concurrent dynamic logic I</em>. Technical Report 90-45, Mathematical Sciences Institute, Cornell University, 1990.</li>
+<li>F. Wolter and M. Zakharyaschev. <em>Intuitionistic modal logics as fragments of classical bimodal logics</em>. In E. Orłowska (ed.), Logic at Work, Kluwer, 1997.</li>
+<li>F. Wolter and M. Zakharyaschev. <em>Intuitionistic modal logic</em>. In A. Cantini, E. Casari and P. Minari (eds), Logic and Foundations of Mathematics, Synthese Library 280, Kluwer, pp. 227–238, 1999.</li>
+</ul>
+<footer>
+<p>My own papers are on the <a href="publications.html">publication list</a>, and talks on the
+<a href="slides.html">slides page</a>. Additions and corrections welcome.</p>
+</footer>
+</div></body></html>
