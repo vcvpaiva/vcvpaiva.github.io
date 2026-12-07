@@ -12,10 +12,11 @@ Draft, to be sorted. For each talk: how it was given (in person or online), and 
 | Year | Event | Place | Title | Format | Hosts paid |
 |------|-------|-------|-------|--------|------------|
 | 2026 | III Encontro Brasileiro de Teoria de Categorias (plenary) | UFJF, Juiz de Fora, MG | [Problems, Proofs, and the Shape of Mathematics](https://vcvpaiva.github.io/includes/talks/recent/recent-3of3/ProblemsFinalJdF2026.pdf) | in person | ? |
-| 2026 | DV60, for Dominic Verity's 60th birthday (plenary) | Baltimore | Fibrational Semantics for Coexisting Implications | online | no |
+| 2026 | DV60, for Dominic Verity's 60th birthday (plenary) | Baltimore | Fibrational Semantics for Coexisting Implications | in person | ? |
 | 2026 | TACL 2026, 12th International Conference on Topology, Algebra and Categories in Logic (invited lecture) | Kraków | [Small Dialectica Categories](https://iphils.uj.edu.pl/tacl/slides/depaiva.pdf) | in person | yes |
 | 2023 | Strange Loop, Papers We Love track (keynote) | St Louis, Missouri | [War Time Proofs and Futuristic Programs](https://vcvpaiva.github.io/includes/talks/recent/recent-2of3/PapersWeLove2023.pdf) | in person | ? |
 | 2023 | II Encontro Brasileiro de Teoria de Categorias (plenary) | São Paulo | [Dialectica and Gödel Doctrines](https://vcvpaiva.github.io/includes/talks/EBCT2023.pdf) | in person | ? |
+| 2023 | Workshop on Doctrines and Fibrations, dedicated to F. William Lawvere (invited lecture) | Università di Padova | [Dialectica Categories and Doctrines](https://events.math.unipd.it/WDF2023/slides/DEPAIVA.pdf) | in person | ? |
 | 2021 | I Encontro Brasileiro de Teoria de Categorias (plenary) | UFES, Vitória (online) | [A semântica nossa de cada dia](https://vcvpaiva.github.io/includes/talks/slideshare/a-semantica-nossa-de-cada-dia.pdf) | online | no |
 | 2018 | Luxembourg Logic for AI Summit, LuxLogAI 2018: joint keynote of RuleML+RR 2018 and GCAI 2018 | University of Luxembourg, Belval | [Bridging Trouble](https://luxlogai.uni.lu/?p=950) | in person | ? |
 | 2014 | ASL North American Annual Meeting (plenary) | Boulder, Colorado | [Edwardian Proofs as Futuristic Programs for Personal Assistants](https://vcvpaiva.github.io/includes/talks/slideshare/boulder2014.pdf) | in person | ? |
