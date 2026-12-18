@@ -5,7 +5,11 @@ nav: false
 sitemap: false
 ---
 
-Draft, to be sorted. For each talk: whether it was given in person or online.
+<style>
+table th:nth-child(5), table td:nth-child(5) { display: none; }
+</style>
+
+Draft, to be sorted. 
 
 ## Keynotes and plenaries
 
