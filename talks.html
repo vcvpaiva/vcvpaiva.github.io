@@ -1,27 +1,12 @@
----
-layout: default
-title: (some) Slides
-nav: false
-sitemap:
-    priority: 0.9
-    changefreq: monthly
----
-
-<p>This page lists a few decks kept with the site. The full chronological
-list of talks, with slides where they exist, is on the
-<a href="/slides.html">slides page</a>.</p>
-
-{% assign collection = site.talks | sort: "year" | reverse %}
-
-<ul class="list-group">
-  {% for talk in collection %}
-        <li class="list-group-item">          
-          <strong>{{ talk.title }}</strong>.
-          {% if talk.venue %} {{ talk.venue }}. {% endif %}
-          {% if talk.year %} {{ talk.year }}. {% endif %}
-            {% if talk.slides %}
-	          [<a href="{{ talk.slides }}">Slides</a>]
-            {% endif %}            
-        </li>
-{% endfor %}
-</ul>  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slides - Valeria de Paiva</title>
+<meta http-equiv="refresh" content="0; url=/slides.html">
+<link rel="canonical" href="https://vcvpaiva.github.io/slides.html">
+</head>
+<body>
+<p>This page has moved: all my slides are now on the <a href="/slides.html">slides page</a>.</p>
+</body>
+</html>
